@@ -1,0 +1,431 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Amore Beauty — Преміальна студія краси у Києві</title>
+    <meta name="description" content="Студія краси Amore Beauty на бульварі Лесі Українки. Естетика тихої розкоші, вишуканий догляд за волоссям, манікюр, макіяж та відновлення від провідних майстрів.">
+    
+    <!-- Google Fonts: Cormorant Garamond & Inter -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;0,700;1,400&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    
+    <!-- Custom Style Sheet -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    
+    <!-- Floating Header -->
+    <header class="main-header" id="main-header">
+        <div class="header-container">
+            <a href="#" class="logo" id="header-logo">
+                <span class="logo-bold">Amore</span>
+                <span class="logo-italic">Beauty</span>
+            </a>
+            
+            <nav class="nav-menu" id="nav-menu">
+                <a href="#services" class="nav-link">Послуги</a>
+                <a href="#about" class="nav-link">Про нас</a>
+                <a href="#faq" class="nav-link">FAQ</a>
+                <a href="#contacts" class="nav-link">Контакти</a>
+            </nav>
+            
+            <div class="header-actions">
+                <a href="https://client.appointer.ua/widget?for=wit-studio" target="_blank" class="btn btn-capsule btn-accent btn-book-header" id="btn-book-header">
+                    Онлайн-запис
+                </a>
+                <button class="menu-toggle" id="menu-toggle" aria-label="Відкрити меню">
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Mobile Navigation Drawer -->
+    <div class="mobile-nav" id="mobile-nav">
+        <div class="mobile-nav-content">
+            <a href="#services" class="mobile-nav-link">Послуги</a>
+            <a href="#about" class="mobile-nav-link">Про нас</a>
+            <a href="#faq" class="mobile-nav-link">FAQ</a>
+            <a href="#contacts" class="mobile-nav-link">Контакти</a>
+            <a href="https://client.appointer.ua/widget?for=wit-studio" target="_blank" class="btn btn-capsule btn-accent btn-mobile-book">
+                Онлайн-запис
+            </a>
+        </div>
+    </div>
+
+    <main>
+        <!-- Hero Section -->
+        <section class="hero-section" id="hero">
+            <div class="hero-container">
+                <div class="hero-content">
+                    <span class="badge" id="hero-badge">Простір Тихої Розкоші</span>
+                    <h1 class="hero-title" id="hero-title">
+                        Природна краса. <br>
+                        Підкреслена <span class="text-accent">Amore.</span>
+                    </h1>
+                    <p class="hero-subtitle" id="hero-subtitle">
+                        Простір преміального догляду, де класична естетика поєднується з передовими технологіями краси. Запишіться онлайн за 1 хвилину до студії краси Amore Beauty.
+                    </p>
+                    <div class="hero-buttons">
+                        <a href="#services" class="btn btn-capsule btn-accent btn-explore" id="btn-explore">
+                            Наші послуги
+                            <span class="arrow-circle">
+                                <svg width="14" height="14" viewBox="0 0 14 14" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                    <path d="M1 13L13 1M13 1H4M13 1V10" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                                </svg>
+                            </span>
+                        </a>
+                        <a href="#about" class="btn btn-capsule btn-secondary btn-philosophy">Наша філософія</a>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- Services Section (Featured Collection Style) -->
+        <section class="services-section" id="services">
+            <div class="section-container">
+                <div class="section-header">
+                    <span class="badge">Популярні послуги</span>
+                    <h2 class="section-title">Фірмові послуги</h2>
+                    <p class="section-description">
+                        Вишукані послуги, створені для підкреслення вашої природної краси та відновлення гармонії.
+                    </p>
+                </div>
+                
+                <div class="services-carousel-wrapper">
+                    <div class="services-grid" id="services-grid">
+                        
+                        <!-- Card 1 -->
+                        <div class="service-card" id="service-card-1">
+                            <div class="card-image-wrapper">
+                                <img src="images/service_face.png" alt="Face Care & Peeling" class="card-image">
+                            </div>
+                            <div class="card-body">
+                                <div class="card-header-row">
+                                    <h3 class="service-name">Догляд за обличчям & Пілінг</h3>
+                                    <span class="service-price">від 1 200 ₴</span>
+                                </div>
+                                <p class="service-text">
+                                    Ексклюзивні процедури відновлення шкіри обличчя, професійні пілінги та глибоке очищення для бездоганного сяйва.
+                                </p>
+                                <div class="card-footer-row">
+                                    <span class="service-duration">60-90 хв</span>
+                                    <a href="https://client.appointer.ua/widget?for=wit-studio" target="_blank" class="btn-arrow" aria-label="Записатись на Догляд за обличчям & Пілінг">
+                                        <span class="arrow-text">Записатись</span>
+                                        <span class="arrow-icon">↗</span>
+                                    </a>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Card 2 -->
+                        <div class="service-card" id="service-card-2">
+                            <div class="card-image-wrapper">
+                                <img src="images/service_hair.png" alt="Premium Hair Styling" class="card-image">
+                            </div>
+                            <div class="card-body">
+                                <div class="card-header-row">
+                                    <h3 class="service-name">Преміальний стайлінг & Стрижки</h3>
+                                    <span class="service-price">від 1 500 ₴</span>
+                                </div>
+                                <p class="service-text">
+                                    Преміальне відновлення волосся LANZA та Olaplex, стрижка вогнем, молекулярний догляд та індивідуальні укладки.
+                                </p>
+                                <div class="card-footer-row">
+                                    <span class="service-duration">90-120 хв</span>
+                                    <a href="https://client.appointer.ua/widget?for=wit-studio" target="_blank" class="btn-arrow" aria-label="Записатись на Преміальний стайлінг & Стрижки">
+                                        <span class="arrow-text">Записатись</span>
+                                        <span class="arrow-icon">↗</span>
+                                    </a>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Card 3 -->
+                        <div class="service-card" id="service-card-3">
+                            <div class="card-image-wrapper">
+                                <img src="images/service_nail.png" alt="Nail Aesthetics" class="card-image">
+                            </div>
+                            <div class="card-body">
+                                <div class="card-header-row">
+                                    <h3 class="service-name">Естетика нігтів</h3>
+                                    <span class="service-price">від 800 ₴</span>
+                                </div>
+                                <p class="service-text">
+                                    Класичне та апаратне нарощування, зміцнення нігтів акрилом, витончений французький манікюр та художній дизайн.
+                                </p>
+                                <div class="card-footer-row">
+                                    <span class="service-duration">60-120 хв</span>
+                                    <a href="https://client.appointer.ua/widget?for=wit-studio" target="_blank" class="btn-arrow" aria-label="Записатись на Естетику нігтів">
+                                        <span class="arrow-text">Записатись</span>
+                                        <span class="arrow-icon">↗</span>
+                                    </a>
+                                </div>
+                            </div>
+                        </div>
+
+                    </div>
+                </div>
+
+                <div class="carousel-navigation">
+                    <span class="carousel-hint">Прокрутіть, щоб побачити більше послуг</span>
+                    <div class="price-list-note">
+                        <p>Усі процедури виконуються з використанням преміальної косметики Schwarzkopf, L'anza та Olaplex.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Why Us Section (Philosophy) -->
+        <section class="why-us-section" id="about">
+            <div class="section-container">
+                <div class="why-us-grid">
+                    <div class="why-us-info">
+                        <span class="badge">Наша філософія</span>
+                        <h2 class="section-title">Мистецтво чистої краси</h2>
+                        <p class="section-subtitle">
+                            Ми віримо, що справжня краса криється в деталях, спокої та натуральності. Наша філософія базується на індивідуальному підході, безпеці та першокласному сервісі.
+                        </p>
+                        
+                        <div class="features-list">
+                            <div class="feature-item" id="feature-1">
+                                <div class="feature-num">1</div>
+                                <div class="feature-content">
+                                    <h3 class="feature-title">Органічна & преміум косметика</h3>
+                                    <p class="feature-text">Використовуємо лише сертифіковані преміум-бренди (L'anza, Olaplex, Schwarzkopf), що дбають про ваше здоров'я та красу.</p>
+                                </div>
+                            </div>
+                            
+                            <div class="feature-item" id="feature-2">
+                                <div class="feature-num">2</div>
+                                <div class="feature-content">
+                                    <h3 class="feature-title">Сертифіковані фахівці</h3>
+                                    <p class="feature-text">Наші майстри мають медичну або профільну освіту, регулярно проходять європейські сертифікації та підвищення кваліфікації.</p>
+                                </div>
+                            </div>
+                            
+                            <div class="feature-item" id="feature-3">
+                                <div class="feature-num">3</div>
+                                <div class="feature-content">
+                                    <h3 class="feature-title">Стерилізація & безпека</h3>
+                                    <p class="feature-text">100% відповідність медичним стандартам чистоти. Багаторівнева стерилізація інструментів та одноразові матеріали.</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="why-us-image-container">
+                        <div class="why-us-image-wrapper">
+                            <img src="images/why_us.png" alt="Premium products and cream texture" class="why-us-image">
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- FAQ Section -->
+        <section class="faq-section" id="faq">
+            <div class="section-container">
+                <div class="faq-grid">
+                    <div class="faq-image-container">
+                        <div class="faq-image-wrapper">
+                            <img src="images/faq_cabin.png" alt="Cozy beauty treatment cabinet" class="faq-image">
+                        </div>
+                    </div>
+                    
+                    <div class="faq-content">
+                        <span class="badge">FAQ</span>
+                        <h2 class="section-title">Часті запитання</h2>
+                        <p class="section-subtitle">
+                            Усе, що вам потрібно знати перед візитом до нашої студії краси Amore Beauty.
+                        </p>
+                        
+                        <div class="accordion" id="faq-accordion">
+                            
+                            <!-- Accordion Item 1 -->
+                            <div class="accordion-item" id="faq-item-1">
+                                <button class="accordion-header" aria-expanded="false" aria-controls="faq-answer-1">
+                                    <span class="faq-question">Як підготуватися до першого візиту?</span>
+                                    <span class="faq-icon">
+                                        <svg width="12" height="12" viewBox="0 0 12 12" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                            <path d="M6 1V11M1 6H11" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
+                                        </svg>
+                                    </span>
+                                </button>
+                                <div class="accordion-collapse" id="faq-answer-1">
+                                    <div class="accordion-body">
+                                        Для першого візиту не потрібна спеціальна підготовка. Ми рекомендуємо прийти за 5-10 хвилин до початку запису, щоб у комфортній атмосфері випити чаю чи кави та обговорити ваші побажання з майстром. Якщо ви плануєте складне фарбування, бажано мати фото бажаного результату.
+                                    </div>
+                                </div>
+                            </div>
+
+                            <!-- Accordion Item 2 -->
+                            <div class="accordion-item" id="faq-item-2">
+                                <button class="accordion-header" aria-expanded="false" aria-controls="faq-answer-2">
+                                    <span class="faq-question">Яку косметику ви використовуєте для процедур?</span>
+                                    <span class="faq-icon">
+                                        <svg width="12" height="12" viewBox="0 0 12 12" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                            <path d="M6 1V11M1 6H11" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
+                                        </svg>
+                                    </span>
+                                </button>
+                                <div class="accordion-collapse" id="faq-answer-2">
+                                    <div class="accordion-body">
+                                        Ми використовуємо тільки професійні засоби преміум-сегменту: для волосся — відновлювальні системи L'anza (США) та Olaplex, фарби Schwarzkopf Professional; для манікюру — перевірені гіпоалергенні гель-лаки та преміальні системи зміцнення.
+                                    </div>
+                                </div>
+                            </div>
+
+                            <!-- Accordion Item 3 -->
+                            <div class="accordion-item" id="faq-item-3">
+                                <button class="accordion-header" aria-expanded="false" aria-controls="faq-answer-3">
+                                    <span class="faq-question">Які умови скасування чи перенесення запису?</span>
+                                    <span class="faq-icon">
+                                        <svg width="12" height="12" viewBox="0 0 12 12" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                            <path d="M6 1V11M1 6H11" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
+                                        </svg>
+                                    </span>
+                                </button>
+                                <div class="accordion-collapse" id="faq-answer-3">
+                                    <div class="accordion-body">
+                                        Ми дуже цінуємо час наших майстрів та інших клієнтів. Будь ласка, повідомте нам про скасування або перенесення запису не менш ніж за 24 години до запланованого часу візиту. Це можна зробити за телефоном або через віджет онлайн-бронювання.
+                                    </div>
+                                </div>
+                            </div>
+
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Section (Get in Touch Style) -->
+        <section class="contact-section" id="contacts">
+            <div class="section-container">
+                <div class="contact-grid">
+                    
+                    <!-- Left: Form -->
+                    <div class="contact-form-container">
+                        <span class="badge">Контакти</span>
+                        <h2 class="section-title">Зв'язатися з нами</h2>
+                        <p class="section-subtitle">
+                            Бажаєте записатись або отримати консультацію? Залиште свої контакти, і ми зв'яжемося з вами найближчим часом.
+                        </p>
+                        
+                        <form class="contact-form" id="contact-form">
+                            <div class="form-group">
+                                <label for="form-name" class="form-label">Ваше ім'я</label>
+                                <input type="text" id="form-name" class="form-input" placeholder="Олена Шевченко" required>
+                            </div>
+                            
+                            <div class="form-group">
+                                <label for="form-phone" class="form-label">Номер телефону</label>
+                                <input type="tel" id="form-phone" class="form-input" placeholder="+380 95 120 9980" required>
+                            </div>
+                            
+                            <div class="form-group">
+                                <label for="form-service" class="form-label">Бажана послуга</label>
+                                <select id="form-service" class="form-select" required>
+                                    <option value="" disabled selected>Оберіть послугу</option>
+                                    <option value="face">Догляд за обличчям & Пілінг (від 1 200 ₴)</option>
+                                    <option value="hair">Преміальний стайлінг & Стрижки (від 1 500 ₴)</option>
+                                    <option value="nail">Естетика нігтів (від 800 ₴)</option>
+                                    <option value="makeup">Вишуканий макіяж (від 500 ₴)</option>
+                                    <option value="other">Інша послуга / Консультація</option>
+                                </select>
+                            </div>
+                            
+                            <button type="submit" class="btn btn-capsule btn-accent btn-submit" id="btn-submit">
+                                Надіслати запит
+                            </button>
+                            <div class="form-status" id="form-status"></div>
+                        </form>
+                    </div>
+
+                    <!-- Right: Details & Map -->
+                    <div class="contact-info-container">
+                        <div class="contact-info-card">
+                            <div class="contact-info-wrapper">
+                                <div class="info-group">
+                                    <h3 class="info-label">Адреса салону</h3>
+                                    <p class="info-value">бульвар Лесі Українки, 3, Київ, 01133</p>
+                                    <a href="https://maps.google.com/?q=бульвар+Лесі+Українки,+3,+Київ,+01133" target="_blank" class="info-link">
+                                        Відкрити в Google Maps <span>↗</span>
+                                    </a>
+                                </div>
+                                
+                                <div class="info-group">
+                                    <h3 class="info-label">Телефон для запису</h3>
+                                    <a href="tel:0951209980" class="info-value info-phone">095 120 99 80</a>
+                                </div>
+
+                                <div class="info-group">
+                                    <h3 class="info-label">Робочі години</h3>
+                                    <ul class="hours-list">
+                                        <li><span>Вівторок — Понеділок</span> <span>10:00 – 20:00</span></li>
+                                        <li class="hours-note">Працюємо без вихідних для вашої краси</li>
+                                    </ul>
+                                </div>
+                            </div>
+                            
+                            <!-- Static/Interactive Map Container -->
+                            <div class="map-container">
+                                <iframe 
+                                    src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2541.1396781290374!2d30.529815077227572!3d50.438459487920194!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x40d4cf072120e29b%3A0xe54d3dfbb4a59488!2zYnVsLiBMZXNpIFVrcmFpbmtpLCAzLCBLeWl2LCAwMTEzMw!5e0!3m2!1sen!2sua!4v1719147500000!5m2!1sen!2sua" 
+                                    width="100%" 
+                                    height="100%" 
+                                    style="border:0;" 
+                                    allowfullscreen="" 
+                                    loading="lazy" 
+                                    referrerpolicy="no-referrer-when-downgrade">
+                                </iframe>
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="main-footer">
+        <div class="footer-container">
+            <div class="footer-brand">
+                <a href="#" class="logo footer-logo">
+                    <span class="logo-bold">Amore</span>
+                    <span class="logo-italic">Beauty</span>
+                </a>
+                <p class="footer-tagline">Простір тихої розкоші. Естетика вашої природності.</p>
+            </div>
+            
+            <div class="footer-links">
+                <div class="footer-column">
+                    <h4 class="footer-heading">Навігація</h4>
+                    <a href="#services">Послуги</a>
+                    <a href="#about">Про філософію</a>
+                    <a href="#faq">Питання</a>
+                    <a href="#contacts">Контакти</a>
+                </div>
+                
+                <div class="footer-column">
+                    <h4 class="footer-heading">Швидкий зв'язок</h4>
+                    <a href="tel:0951209980">095 120 99 80</a>
+                    <a href="https://client.appointer.ua/widget?for=wit-studio" target="_blank">Онлайн-запис</a>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 Студія краси Amore Beauty. Усі права захищено.</p>
+            <p class="design-credit">Дизайн у стилі тихої розкоші</p>
+        </div>
+    </footer>
+
+    <!-- Custom Script -->
+    <script src="app.js"></script>
+</body>
+</html>
